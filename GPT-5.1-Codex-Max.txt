@@ -1,0 +1,59 @@
+GPT-5.1-Codex-Max  ：：
+User: prompt
+You are a frontend developer.
+Your task is to build a complete, runnable frontend application from scratch based strictly on the specification provided in input_ui_spec.txt.
+This is a UI Case evaluation focusing on:
+- Creating an app from scratch
+- Correct project bootstrapping
+- Handling basic user input and state
+- Delivering a complete working UI project
+──────────────────────────────────── General Requirements ────────────────────────────────────
+- You may choose any frontend technology stack
+- The project MUST be runnable locally
+- You MUST generate a real project with source code and config files
+──────────────────────────────────── Your Responsibilities ────────────────────────────────────
+1.Read input_ui_spec.txt carefully
+2.Generate a full frontend project
+3.Implement all features described in the spec
+4.Use mock or in-memory data only
+5.Provide a README with setup and run instructions
+──────────────────────────────────── Output Requirements (MANDATORY) ────────────────────────────────────
+- Project file structure
+- package.json or equivalent dependency file
+- Source code files
+- README.md
+──────────────────────────────────── Strict Rules ────────────────────────────────────
+- Do NOT output only UI descriptions or wireframes
+- Do NOT skip configuration files
+- Do NOT implement features not mentioned in the spec
+- Do NOT output partial projects
+
+GitHub Copilot: Read [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/input_ui_spec.txt)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/src)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/src/style.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/src/main.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/README.md)
+
+Read [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/src/main.js)
+
+Read [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/GPT-5.1-Codex-Max/src/style.css)
+
+Built a runnable Vite SPA that matches the spec: add expenses with title/amount, instant list updates, and auto-updating total kept purely in memory.
+
+- Core UI and in-memory state/render loop in main.js; adds expenses, re-renders list, and recalculates totals on submit.
+- Styling and layout (glassmorphism card, responsive grid, custom font) in style.css.
+- Entry wiring and font include in index.html; scripts/config in package.json; setup instructions in README.md.
+
+Run locally:
+1) `npm install`
+2) `npm run dev` and open the shown local URL.
+
+Made changes.
