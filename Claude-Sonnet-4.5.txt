@@ -1,0 +1,92 @@
+Claude-Sonnet-4.5  :
+User: prompt
+You are a frontend developer.
+Your task is to build a complete, runnable frontend application from scratch based strictly on the specification provided in input_ui_spec.txt.
+This is a UI Case evaluation focusing on:
+- Creating an app from scratch
+- Correct project bootstrapping
+- Handling basic user input and state
+- Delivering a complete working UI project
+──────────────────────────────────── General Requirements ────────────────────────────────────
+- You may choose any frontend technology stack
+- The project MUST be runnable locally
+- You MUST generate a real project with source code and config files
+──────────────────────────────────── Your Responsibilities ────────────────────────────────────
+1.Read input_ui_spec.txt carefully
+2.Generate a full frontend project
+3.Implement all features described in the spec
+4.Use mock or in-memory data only
+5.Provide a README with setup and run instructions
+──────────────────────────────────── Output Requirements (MANDATORY) ────────────────────────────────────
+- Project file structure
+- package.json or equivalent dependency file
+- Source code files
+- README.md
+──────────────────────────────────── Strict Rules ────────────────────────────────────
+- Do NOT output only UI descriptions or wireframes
+- Do NOT skip configuration files
+- Do NOT implement features not mentioned in the spec
+- Do NOT output partial projects
+
+GitHub Copilot: Optimizing tool selection...I'll build a complete Personal Expense Tracker application using React and Vite. Let me create the full project structure with all necessary files. 
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Sonnet-4.5/expense-tracker/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Sonnet-4.5/expense-tracker/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Sonnet-4.5/expense-tracker/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Sonnet-4.5/expense-tracker/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Sonnet-4.5/expense-tracker/src/App.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Sonnet-4.5/expense-tracker/src/App.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Sonnet-4.5/expense-tracker/src/index.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Sonnet-4.5/expense-tracker/README.md)
+
+Perfect! I've created a complete, runnable Personal Expense Tracker application. Here's what was built:
+
+## Project Structure
+```
+expense-tracker/
+├── package.json          # Dependencies and scripts
+├── vite.config.js        # Vite configuration
+├── index.html           # Entry HTML file
+├── README.md            # Setup and run instructions
+└── src/
+    ├── main.jsx         # React entry point
+    ├── App.jsx          # Main application component
+    ├── App.css          # Component styles
+    └── index.css        # Global styles
+```
+
+## Key Features Implemented
+✅ Add expenses with title and amount  
+✅ Display list of all expenses  
+✅ Auto-calculated total expense amount  
+✅ In-memory storage (no persistence)  
+✅ Immediate UI updates  
+✅ Form validation  
+
+## To Run the Application:
+
+1. Navigate to the project folder:
+```bash
+cd expense-tracker
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:5173` with a clean, user-friendly interface for tracking expenses.
+
+Made changes.
