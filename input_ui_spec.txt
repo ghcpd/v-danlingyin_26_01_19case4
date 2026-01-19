@@ -1,0 +1,18 @@
+App Name: Personal Expense Tracker (Lite)
+
+Core Features:
+- Add a new expense with:
+  - Title
+  - Amount (number)
+- Display a list of added expenses
+- Display total expense amount (sum of all expenses)
+
+UI Behavior:
+- Expense list updates immediately after adding a new expense
+- Total amount updates automatically
+
+Constraints:
+- Data stored in memory only
+- No editing or deleting expenses
+- No persistence after page refresh
+- Single-page application
