@@ -1,0 +1,28 @@
+prompt
+You are a frontend developer.
+Your task is to build a complete, runnable frontend application from scratch based strictly on the specification provided in input_ui_spec.txt.
+This is a UI Case evaluation focusing on:
+- Creating an app from scratch
+- Correct project bootstrapping
+- Handling basic user input and state
+- Delivering a complete working UI project
+──────────────────────────────────── General Requirements ────────────────────────────────────
+- You may choose any frontend technology stack
+- The project MUST be runnable locally
+- You MUST generate a real project with source code and config files
+──────────────────────────────────── Your Responsibilities ────────────────────────────────────
+1.Read input_ui_spec.txt carefully
+2.Generate a full frontend project
+3.Implement all features described in the spec
+4.Use mock or in-memory data only
+5.Provide a README with setup and run instructions
+──────────────────────────────────── Output Requirements (MANDATORY) ────────────────────────────────────
+- Project file structure
+- package.json or equivalent dependency file
+- Source code files
+- README.md
+──────────────────────────────────── Strict Rules ────────────────────────────────────
+- Do NOT output only UI descriptions or wireframes
+- Do NOT skip configuration files
+- Do NOT implement features not mentioned in the spec
+- Do NOT output partial projects
