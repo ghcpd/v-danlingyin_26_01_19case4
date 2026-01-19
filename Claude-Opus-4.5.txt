@@ -1,0 +1,69 @@
+Claude-Opus-4.5  ：：
+User: prompt
+You are a frontend developer.
+Your task is to build a complete, runnable frontend application from scratch based strictly on the specification provided in input_ui_spec.txt.
+This is a UI Case evaluation focusing on:
+- Creating an app from scratch
+- Correct project bootstrapping
+- Handling basic user input and state
+- Delivering a complete working UI project
+──────────────────────────────────── General Requirements ────────────────────────────────────
+- You may choose any frontend technology stack
+- The project MUST be runnable locally
+- You MUST generate a real project with source code and config files
+──────────────────────────────────── Your Responsibilities ────────────────────────────────────
+1.Read input_ui_spec.txt carefully
+2.Generate a full frontend project
+3.Implement all features described in the spec
+4.Use mock or in-memory data only
+5.Provide a README with setup and run instructions
+──────────────────────────────────── Output Requirements (MANDATORY) ────────────────────────────────────
+- Project file structure
+- package.json or equivalent dependency file
+- Source code files
+- README.md
+──────────────────────────────────── Strict Rules ────────────────────────────────────
+- Do NOT output only UI descriptions or wireframes
+- Do NOT skip configuration files
+- Do NOT implement features not mentioned in the spec
+- Do NOT output partial projects
+
+GitHub Copilot: I'll create a complete Personal Expense Tracker application using React with Vite. Let me build the full project structure. 
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/src/index.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/src/App.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/src/components/ExpenseForm.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/src/components/ExpenseList.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/src/components/TotalAmount.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case4/Claude-Opus-4.5/expense-tracker/README.md)
+
+I've created the complete Personal Expense Tracker application. Let me install the dependencies and run it to verify it works: 
+
+Ran terminal command: cd "c:\Users\v-danlingyin\Documents\microsoft_projects_files\bugBash\26.1\1.19\case4\Claude-Opus-4.5\expense-tracker"; npm install
+
+Dependencies installed. Now let me start the development server: 
+
+Ran terminal command: npm run dev
+
+Let me run the command with the correct path: 
+
+Ran terminal command: Set-Location "c:\Users\v-danlingyin\Documents\microsoft_projects_files\bugBash\26.1\1.19\case4\Claude-Opus-4.5\expense-tracker"; npm run dev
+
+The application is running. Let me open it in the browser: 
+
+Opened Simple Browser at http://localhost:5173
+
+Made changes.
